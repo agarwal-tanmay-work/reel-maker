@@ -1,0 +1,4 @@
+house_a: "Honor bilt modern homes. (1921) (14760953281).jpg" by Sears. Roebuck and Co., No restrictions, https://commons.wikimedia.org/wiki/File:Honor_bilt_modern_homes._(1921)_(14760953281).jpg
+house_b: "Honor bilt modern homes. (1921) (14740896766).jpg" by Internet Archive Book Images, No restrictions, https://commons.wikimedia.org/wiki/File:Honor_bilt_modern_homes._(1921)_(14740896766).jpg
+house_c: "Honor bilt modern homes. (1921) (14761691534).jpg" by Sears. Roebuck and Co., No restrictions, https://commons.wikimedia.org/wiki/File:Honor_bilt_modern_homes._(1921)_(14761691534).jpg
+house_d: "Honor bilt modern homes. (1921) (14741110246).jpg" by Sears. Roebuck and Co., No restrictions, https://commons.wikimedia.org/wiki/File:Honor_bilt_modern_homes._(1921)_(14741110246).jpg

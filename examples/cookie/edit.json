@@ -1,0 +1,3 @@
+{"video": "clip.mp4", "style": "tight", "punch_in": 1.0,
+ "cut": [[0.0, 7.0, "earlier part"], [22.95, 33.0, "later part"]],
+ "captions": {"srt": true, "burn": false}, "audio": {"denoise": true, "lufs": -14}}

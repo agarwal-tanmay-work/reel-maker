@@ -1,0 +1,4 @@
+cookie: "Airmen's Annual Cookie Drive 7569841.jpg" by Airman 1st Class Elizabeth Figueroa, Public domain, https://commons.wikimedia.org/wiki/File:Airmen%27s_Annual_Cookie_Drive_7569841.jpg
+flour: "Flour 07.jpg" by Shams948, CC0, https://commons.wikimedia.org/wiki/File:Flour_07.jpg
+eggs: "A Tray Of Eggs.jpg" by safaritravelplus, CC0, https://commons.wikimedia.org/wiki/File:A_Tray_Of_Eggs.jpg
+earth: "Eastern Hemisphere - Blue Marble 2012" by GSFC, NASA, public domain, https://images.nasa.gov/details/GSFC_20171208_Archive_e001788

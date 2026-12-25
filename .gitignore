@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.log
+Thumbs.db
+desktop.ini
+
+# working files of a reel, if one is ever made in here
+plates/
+br/
+work/
+master.mp4
+_*.mp4
+_*.wav

@@ -1,0 +1,399 @@
+{
+ "span": [
+  0,
+  16.1
+ ],
+ "cuts": [],
+ "words": [
+  {
+   "word": "It's",
+   "raw": "It's",
+   "start": 0.13,
+   "end": 0.28
+  },
+  {
+   "word": "sort",
+   "raw": "sort",
+   "start": 0.28,
+   "end": 0.38
+  },
+  {
+   "word": "of",
+   "raw": "of",
+   "start": 0.38,
+   "end": 0.48
+  },
+  {
+   "word": "like",
+   "raw": "like",
+   "start": 0.48,
+   "end": 0.7
+  },
+  {
+   "word": "baking.",
+   "raw": "baking.",
+   "start": 0.7,
+   "end": 1.19
+  },
+  {
+   "word": "You",
+   "raw": "You",
+   "start": 1.7,
+   "end": 1.76
+  },
+  {
+   "word": "can",
+   "raw": "can",
+   "start": 1.76,
+   "end": 1.9
+  },
+  {
+   "word": "start",
+   "raw": "start",
+   "start": 1.9,
+   "end": 2.1
+  },
+  {
+   "word": "out",
+   "raw": "out",
+   "start": 2.1,
+   "end": 2.3
+  },
+  {
+   "word": "with",
+   "raw": "with",
+   "start": 2.3,
+   "end": 2.46
+  },
+  {
+   "word": "a",
+   "raw": "a",
+   "start": 2.46,
+   "end": 2.54
+  },
+  {
+   "word": "set",
+   "raw": "set",
+   "start": 2.54,
+   "end": 2.7
+  },
+  {
+   "word": "of",
+   "raw": "of",
+   "start": 2.7,
+   "end": 2.86
+  },
+  {
+   "word": "original",
+   "raw": "original",
+   "start": 2.86,
+   "end": 3.24
+  },
+  {
+   "word": "ingredients,",
+   "raw": "ingredients,",
+   "start": 3.24,
+   "end": 4.04
+  },
+  {
+   "word": "mix",
+   "raw": "mix",
+   "start": 4.16,
+   "end": 4.24
+  },
+  {
+   "word": "them",
+   "raw": "them",
+   "start": 4.24,
+   "end": 4.46
+  },
+  {
+   "word": "together,",
+   "raw": "together,",
+   "start": 4.46,
+   "end": 5.04
+  },
+  {
+   "word": "and",
+   "raw": "and",
+   "start": 5.04,
+   "end": 5.04
+  },
+  {
+   "word": "put",
+   "raw": "put",
+   "start": 5.04,
+   "end": 5.18
+  },
+  {
+   "word": "them",
+   "raw": "them",
+   "start": 5.18,
+   "end": 5.36
+  },
+  {
+   "word": "in",
+   "raw": "in",
+   "start": 5.36,
+   "end": 5.46
+  },
+  {
+   "word": "the",
+   "raw": "the",
+   "start": 5.46,
+   "end": 5.6
+  },
+  {
+   "word": "oven.",
+   "raw": "oven.",
+   "start": 5.6,
+   "end": 6.1
+  },
+  {
+   "word": "And",
+   "raw": "And",
+   "start": 6.52,
+   "end": 6.6
+  },
+  {
+   "word": "when",
+   "raw": "when",
+   "start": 6.6,
+   "end": 6.76
+  },
+  {
+   "word": "it",
+   "raw": "it",
+   "start": 6.76,
+   "end": 6.94
+  },
+  {
+   "word": "comes",
+   "raw": "comes",
+   "start": 6.94,
+   "end": 7.14
+  },
+  {
+   "word": "out",
+   "raw": "out",
+   "start": 7.14,
+   "end": 7.42
+  },
+  {
+   "word": "of",
+   "raw": "of",
+   "start": 7.42,
+   "end": 7.5
+  },
+  {
+   "word": "the",
+   "raw": "the",
+   "start": 7.5,
+   "end": 7.62
+  },
+  {
+   "word": "oven,",
+   "raw": "oven,",
+   "start": 7.62,
+   "end": 8.04
+  },
+  {
+   "word": "you",
+   "raw": "you",
+   "start": 8.04,
+   "end": 8.06
+  },
+  {
+   "word": "have",
+   "raw": "have",
+   "start": 8.06,
+   "end": 8.2
+  },
+  {
+   "word": "a",
+   "raw": "a",
+   "start": 8.2,
+   "end": 8.3
+  },
+  {
+   "word": "delicious",
+   "raw": "delicious",
+   "start": 8.3,
+   "end": 8.58
+  },
+  {
+   "word": "chocolate",
+   "raw": "chocolate",
+   "start": 8.58,
+   "end": 8.96
+  },
+  {
+   "word": "chip",
+   "raw": "chip",
+   "start": 8.96,
+   "end": 9.14
+  },
+  {
+   "word": "cookie,",
+   "raw": "cookie,",
+   "start": 9.14,
+   "end": 9.64
+  },
+  {
+   "word": "or",
+   "raw": "or",
+   "start": 9.64,
+   "end": 9.64
+  },
+  {
+   "word": "a",
+   "raw": "a",
+   "start": 9.64,
+   "end": 9.78
+  },
+  {
+   "word": "delicious",
+   "raw": "delicious",
+   "start": 9.78,
+   "end": 10.0
+  },
+  {
+   "word": "piece",
+   "raw": "piece",
+   "start": 10.0,
+   "end": 10.24
+  },
+  {
+   "word": "of",
+   "raw": "of",
+   "start": 10.24,
+   "end": 10.46
+  },
+  {
+   "word": "banana",
+   "raw": "banana",
+   "start": 10.46,
+   "end": 10.64
+  },
+  {
+   "word": "bread.",
+   "raw": "bread.",
+   "start": 10.64,
+   "end": 11.2
+  },
+  {
+   "word": "But",
+   "raw": "But",
+   "start": 11.46,
+   "end": 11.54
+  },
+  {
+   "word": "you",
+   "raw": "you",
+   "start": 11.54,
+   "end": 11.7
+  },
+  {
+   "word": "don't",
+   "raw": "don't",
+   "start": 11.7,
+   "end": 11.9
+  },
+  {
+   "word": "know",
+   "raw": "know",
+   "start": 11.9,
+   "end": 12.04
+  },
+  {
+   "word": "what",
+   "raw": "what",
+   "start": 12.04,
+   "end": 12.18
+  },
+  {
+   "word": "the",
+   "raw": "the",
+   "start": 12.18,
+   "end": 12.28
+  },
+  {
+   "word": "original",
+   "raw": "original",
+   "start": 12.28,
+   "end": 12.56
+  },
+  {
+   "word": "source",
+   "raw": "source",
+   "start": 12.56,
+   "end": 12.92
+  },
+  {
+   "word": "ingredients",
+   "raw": "ingredients",
+   "start": 12.92,
+   "end": 13.44
+  },
+  {
+   "word": "were",
+   "raw": "were",
+   "start": 13.44,
+   "end": 13.68
+  },
+  {
+   "word": "like.",
+   "raw": "like.",
+   "start": 13.68,
+   "end": 13.96
+  },
+  {
+   "word": "And",
+   "raw": "And",
+   "start": 14.22,
+   "end": 14.3
+  },
+  {
+   "word": "the",
+   "raw": "the",
+   "start": 14.3,
+   "end": 14.4
+  },
+  {
+   "word": "same",
+   "raw": "same",
+   "start": 14.4,
+   "end": 14.6
+  },
+  {
+   "word": "is",
+   "raw": "is",
+   "start": 14.6,
+   "end": 14.76
+  },
+  {
+   "word": "true",
+   "raw": "true",
+   "start": 14.76,
+   "end": 15.0
+  },
+  {
+   "word": "with",
+   "raw": "with",
+   "start": 15.0,
+   "end": 15.22
+  },
+  {
+   "word": "the",
+   "raw": "the",
+   "start": 15.22,
+   "end": 15.32
+  },
+  {
+   "word": "earth.",
+   "raw": "earth.",
+   "start": 15.32,
+   "end": 15.62
+  }
+ ]
+}
